@@ -1,0 +1,5 @@
+# Python 3.14 compatible dependency ranges.
+# Let pip select releases that publish CPython 3.14 wheels.
+fastapi>=0.115.12
+uvicorn[standard]>=0.34.0
+pydantic>=2.12.0

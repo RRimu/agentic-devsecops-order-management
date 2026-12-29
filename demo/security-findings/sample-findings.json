@@ -1,0 +1,26 @@
+{
+  "scan_id": "training-scan-001",
+  "application": "order-management-api",
+  "findings": [
+    {
+      "id": "DEMO-001",
+      "scanner": "TrainingFixture",
+      "type": "DEPENDENCY",
+      "package": "example-package",
+      "installed_version": "1.0.0",
+      "fixed_version": "1.0.2",
+      "severity": "HIGH",
+      "description": "Synthetic training finding. This is not a real CVE or a live scanner result.",
+      "status": "OPEN"
+    },
+    {
+      "id": "DEMO-002",
+      "scanner": "TrainingFixture",
+      "type": "CODE",
+      "file": "app/main.py",
+      "severity": "LOW",
+      "description": "Synthetic training finding used to demonstrate triage and routing.",
+      "status": "OPEN"
+    }
+  ]
+}
